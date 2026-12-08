@@ -1,0 +1,37 @@
+STRONA ŚLUBNA – PATRYCJA I MATEUSZ
+==================================
+
+Jak obejrzeć stronę na tym komputerze
+- Kliknij dwa razy plik index.html. Strona otworzy się w przeglądarce.
+- Tak otwarta strona nie może odtwarzać YouTube'a u siebie, więc filmy
+  z YouTube'a otworzą się w nowej karcie. Po opublikowaniu strony
+  w internecie będą się odtwarzać na stronie.
+
+Co jest w tym folderze
+- index.html – sama strona.
+- film/ – film w tle na górze strony (wersja na komputer i na telefon)
+  i zdjęcie, które widać, zanim film się wczyta.
+- klipy/ – krótkie fragmenty z wesela z dźwiękiem (rozmowy, życzenia,
+  rady babć, brama strażaków z OSP) i ich ciche podglądy; w klipy/audio/
+  krótkie nagrania głosowe, a w klipy/audio/telefon/ nagrania z telefonu
+  życzeń.
+- kadry/ – klatki wycięte z filmów.
+- zdjecia/ – zdjęcia. Pliki z „-m” są mniejsze (do kafelków), pliki z „-d”
+  większe (do powiększenia).
+
+Filmy z YouTube'a
+Na stronie jest sześć filmów: klip „Rolnik znalazł żonę”, film ślubny,
+zwiastun, klip ślubny, plener w Baranowie Sandomierskim i rolka z pleneru.
+Żeby zmienić film, najprościej poprosić o to Claude'a. Film na YouTubie
+musi być publiczny albo niepubliczny (z linkiem). Film prywatny się
+na stronie nie odtworzy.
+
+Publikacja
+Strona jest w internecie pod adresem:
+https://pawel202685.github.io/nasz-slub-pm/
+Pliki strony są w repozytorium https://github.com/Pawel202685/nasz-slub-pm
+(razem około 225 MB). Zmiana wysłana do repozytorium pojawia się na stronie
+po kilku minutach. Strony nie ma w Google ani w innych wyszukiwarkach:
+otworzy ją każdy, kto dostanie link.
+- podglad.jpg – obrazek, który widać, kiedy ktoś wyśle link do strony
+  (np. w Messengerze albo na WhatsAppie).
